@@ -1,16 +1,50 @@
-## Hi there 👋
+<h1 align="center">Yixin Xu</h1>
 
-<!--
-**xyx161/xyx161** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=800&color=2EA44F&center=true&vCenter=true&width=900&lines=Software+Engineering+%40+Northwestern+Polytechnical+University" alt="Software Engineering @ NPU" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <sub>NPU · software · 2026</sub>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/xyx161">
+    <img src="https://img.shields.io/badge/GitHub-xyx161-181717?logo=github" alt="GitHub"/>
+  </a>
+  <img src="https://img.shields.io/badge/Open%20to-Collaboration-2ea44f" alt="Open to collaboration"/>
+</p>
+
+## About Me
+
+I'm a first-year undergraduate at the School of Software, Northwestern Polytechnical University (NPU). I'm currently learning software engineering, AI applications, and embedded/robotics systems.
+
+I enjoy building things end to end — an Android app, a ROS node, or a small tool — and testing them until they actually run.
+
+## Projects
+
+### EvidenceWalk
+
+An Android app for recording and archiving evidence in handover and inspection scenarios. In this team project, I worked on the three-zone archive (in progress / drafts / sealed) with a recycle bin, the photo-submission flow, and tested the flows on an Android emulator.
+
+`Kotlin` · `Android` · `JavaScript`
+
+### ROS 1 / ROS 2 Workspaces
+
+Set up `catkin_ws` (ROS 1 Noetic) and `ros2_ws` (ROS 2 Humble), wrote C++/Python publisher-subscriber nodes, and ran Turtlesim.
+
+`ROS` · `C++` · `Python` · `Linux`
+
+## Tech Stack
+
+`Kotlin` · `Python` · `C/C++` · `Git` · `Linux / WSL` · `ROS 1 / 2` · `Android`
+
+## Currently Learning
+
+- Software engineering fundamentals
+- Android development with Kotlin
+- ROS 2 and embedded systems
+
+## Contact
+
+- GitHub: [@xyx161](https://github.com/xyx161)
