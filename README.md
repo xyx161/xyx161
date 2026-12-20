@@ -33,13 +33,13 @@ Currently developing the initial version, with a focus on reliable information e
 
 `Python` · `AI-assisted Extraction` · `iCalendar` · `Automation`
 
-### [EvidenceWalk](这里替换成仓库地址)
+### EvidenceWalk（now private）
 
 An Android app for recording and archiving evidence in handover and inspection scenarios.
 
 `Kotlin` · `Android` · `JavaScript`
 
-### [ROS 1 / ROS 2 Workspaces](这里替换成仓库地址)
+### ROS 1 / ROS 2 Workspaces
 
 Set up `catkin_ws` (ROS 1 Noetic) and `ros2_ws` (ROS 2 Humble), wrote C++/Python publisher-subscriber nodes, and ran Turtlesim.
 
