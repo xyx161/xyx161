@@ -23,13 +23,23 @@ I enjoy building things end to end — an Android app, a ROS node, or a small to
 
 ## Projects
 
-### EvidenceWalk
+### [CourseNotice-Calendar](https://github.com/xyx161/CourseNotice-Calendar)
 
-An Android app for recording and archiving evidence in handover and inspection scenarios. In this team project, I worked on the three-zone archive (in progress / drafts / sealed) with a recycle bin, the photo-submission flow, and tested the flows on an Android emulator.
+A course schedule management tool that converts course announcements into calendar events.
+
+The project supports manual course entry, AI-assisted information extraction, and iCalendar (`.ics`) export, making it easier to organize course schedules and import them into calendar applications.
+
+Currently developing the initial version, with a focus on reliable information extraction and structured calendar event generation.
+
+`Python` · `AI-assisted Extraction` · `iCalendar` · `Automation`
+
+### [EvidenceWalk](这里替换成仓库地址)
+
+An Android app for recording and archiving evidence in handover and inspection scenarios.
 
 `Kotlin` · `Android` · `JavaScript`
 
-### ROS 1 / ROS 2 Workspaces
+### [ROS 1 / ROS 2 Workspaces](这里替换成仓库地址)
 
 Set up `catkin_ws` (ROS 1 Noetic) and `ros2_ws` (ROS 2 Humble), wrote C++/Python publisher-subscriber nodes, and ran Turtlesim.
 
